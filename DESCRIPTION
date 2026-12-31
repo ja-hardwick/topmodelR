@@ -1,9 +1,10 @@
 Package: topmodelR
-Title: What the Package Does (One Line, Title Case)
+Title: TOPMODEL simulations in R
 Version: 0.0.0.9000
 Authors@R: 
-    person("First", "Last", , "first.last@example.com", role = c("aut", "cre"))
-Description: What the package does (one paragraph).
+    person("James", "Hardwick", role = c("aut", "cre"))
+    comment(c(ORCID = "0000-0002-4431-009X")))
+Description: To be added soon.
 License: GPL (>= 3)
 Config/roxygen2/version: 8.1.1
 Encoding: UTF-8
