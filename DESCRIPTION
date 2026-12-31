@@ -1,9 +1,10 @@
 Package: topmodelR
 Title: TOPMODEL simulations in R
 Version: 0.0.0.9000
-Authors@R: 
-    person("James", "Hardwick", role = c("aut", "cre"))
-    comment(c(ORCID = "0000-0002-4431-009X")))
+Authors@R:
+    person("James", "Hardwick", email = "your.email@example.com",
+           role = c("aut", "cre"),
+           comment = c(ORCID = "0000-0002-4431-009X"))
 Description: To be added soon.
 License: GPL (>= 3)
 Config/roxygen2/version: 8.1.1
