@@ -11,11 +11,11 @@
 To be added soon.
 }
 \author{
-\strong{Maintainer}: James Hardwick \email{your.email@example.com} (\href{https://orcid.org/0000-0002-4431-009X}{ORCID})
+\strong{Maintainer}: James Hardwick (\href{https://orcid.org/0000-0002-4431-009X}{ORCID})
 
 Authors:
 \itemize{
-  \item James Hardwick \email{your.email@example.com} (\href{https://orcid.org/0000-0002-4431-009X}{ORCID})
+  \item James Hardwick (\href{https://orcid.org/0000-0002-4431-009X}{ORCID})
 }
 
 }
